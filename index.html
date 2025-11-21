@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendar</title>
+  <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+  <div class="calendar-container">
+    <div class="calendar-header">
+      <button id="prevMonth">‹</button>
+      <span id="monthYear"></span>
+      <button id="nextMonth">›</button>
+      <button id="jumpToday">Today</button>
+      <button id="themeToggle">🌙 Dark Mode</button>
+    </div>
+    <div class="calendar-grid"></div>
+    <div class="event-panel">
+      <h3>Add Event</h3>
+      <input type="date" id="eventDate">
+      <input type="text" id="eventTitle" placeholder="Title">
+      <input type="text" id="eventDesc" placeholder="Description">
+      <button id="addEvent">Add Event</button>
+      <hr>
+      <h3>Events</h3>
+      <ul id="eventList"></ul>
+    </div>
+  </div>
+  <script src="calendar.js"></script>
+</body>
+</html>
